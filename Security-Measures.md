@@ -6,8 +6,9 @@ with a minimum set and evolving to a more comprehensive group.
 Here can be found the set of security measures that must be implemented in order to begin
 applying the Secure Software Development Lifecycle. The standard adopted to present the
 security measures is:
+
 Threat:
-• ## <Threat name>
+• **<Threat name>**
 Security Measures to prevent:
 • <List of measures to prevent the threat>
 Current adoption status:
