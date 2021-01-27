@@ -11,8 +11,7 @@ into the company. However, it doesn't make any sense to create everything from s
 wise to start from well defined and accepted references, even if from the beginning it is only
 possible to apply a smaller subset of the references chosen.
 
-The suggested reference for threats that must be avoided initially is based in the OWASP Top 10
-(OWASP Top 10 - 2017). OWASP stands for Open Web Application Security Project, an
+The suggested reference for threats that must be avoided initially is based in the [OWASP Top 10 - 2017](https://owasp.org/www-project-top-ten/2017/). OWASP stands for Open Web Application Security Project, an
 organization specialized in software security. OWASP provides recommendations based in the
 information received from hundreds of institutions and individuals involved with security
 management.
