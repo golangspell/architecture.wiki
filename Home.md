@@ -5,4 +5,4 @@ A consistent architecture can help us to prevent serious design problems and red
 In following sections can be found info about different architecture aspects, that must be observed during the software development lifecycle.
 
 *[Development Process](https://github.com/golangspell/architecture/wiki/Development-Process)
-*
+*[Architecture Patterns](https://github.com/golangspell/architecture/wiki/Architecture-Patterns)
