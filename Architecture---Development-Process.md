@@ -35,12 +35,12 @@ The desired output artifacts of this phase are:
 * Macro description of the business need that motivated the solution;
 * User Stories describing what features must be delivered by the provided solution. The
 feature meaning here is related to the business need that must be fulfilled, not related to the technical solution. One example of Use Story title could be "Register Customer" (not "Save a Customer in the Database" or something similar). A Use Story must contain what feature must be delivered, to whom, with what purpose, how (specific business rules) and why. The User Stories can be structured like this:
-* **As** a user of my e-commerce,
+* **As a** user of my e-commerce,
 * **I want to** be able to register myself by inputing my personal data, my address and
 my financial data,
 * **So that** I can receive information about campaigns and I can buy products with one click.
  
-**As** a fragment identifies who is the actor interested in the solution.
+**As a** fragment identifies who is the actor interested in the solution.
 **I want to** fragment shows what is the feature to deliver and how must be the behavior ("by inputing my personal data, my address and my financial data"). This is the place to put all relevant business rules information.
 **So that** fragment is used to make it explicit why the solution delivers value to the business.
 
@@ -55,15 +55,15 @@ The time limit to finish the Grooming is the end of the former Sprint.
 * The improved User Stories, with the new information gathered during the Grooming;
 * A primitive work plan made by Development and Q.A. specialists:
 1. Development:
-1.1 What will be the technologies used in the project;
-1.1 What services must be built;
-1.1 What existent features can be reused;
-1.1 What will be the basic systems interactions;
+1.1. What will be the technologies used in the project;
+1.1. What services must be built;
+1.1. What existent features can be reused;
+1.1. What will be the basic systems interactions;
 1. Q.A.
-1.1 What aspects must be tested in the new artifacts;
-1.1 What possible impacts must be checked in the existent features;
-1.1 What regression testing must be prepared;
-1.1 What kind of monitoring is needed;
+1.1. What aspects must be tested in the new artifacts;
+1.1. What possible impacts must be checked in the existent features;
+1.1. What regression testing must be prepared;
+1.1. What kind of monitoring is needed;
   
 Estimate
 Responsible: Development Specialists, Q.A. Specialists Description:
