@@ -20,6 +20,8 @@ List of Threats addressed:
 * Insecure Deserialization
 
 
+***
+
 The standard adopted to present the security measures is:
 
 Threat:
@@ -33,8 +35,14 @@ Security Measures to prevent:
 * Current adoption status:
 * [Solved (by frameworks / security tools) / Must be applied (human actions needed)]
 
+***
+
+
+
 
 Following will be presented the specific measures for the known threads: 
+
+
 
 
 Threat:
