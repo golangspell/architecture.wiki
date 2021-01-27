@@ -32,8 +32,7 @@ Security Measures to prevent:
 * [List of measures to prevent the threat]
 
 
-* Current adoption status:
-* [Solved (by frameworks / security tools) / Must be applied (human actions needed)]
+* Current adoption status: [Solved (by frameworks / security tools) / Must be applied (human actions needed)]
 
 ***
 
@@ -50,8 +49,7 @@ Following will be presented the specific measures for the known threads:
 Security Measures to prevent:
 * Always use parameterized queries to avoid code injection;
 
-* Current adoption status:
-* Must be applied
+* Current adoption status: Must be applied
 
 
 
@@ -64,8 +62,7 @@ Security Measures to prevent:
 * Whenever is possible add captchas to authentication processes;
 * Multi-factor authentication for very critical applications;
 
-* Current adoption status:
-* Must be applied
+* Current adoption status: Must be applied
 
 
 
@@ -80,8 +77,7 @@ Security Measures to prevent:
 classification;
 * Disable caching for responses containing sensitive data;
 
-* Current adoption status:
-* Must be applied
+* Current adoption status: Must be applied
 
 
 
@@ -89,8 +85,7 @@ classification;
 Security Measures to prevent:
 * Preferably avoid using XML for integration, use JSON instead;
 
-* Current adoption status:
-* Must be applied
+* Current adoption status: Must be applied
 
 
 
@@ -100,8 +95,7 @@ Security Measures to prevent:
 * All API must be private by default, deny by default, enforce record ownership, rather
 than accepting that the user can create, read, update, or delete any record;
 
-* Current adoption status:
-* Must be applied
+* Current adoption status: Must be applied
 
 
 
@@ -112,8 +106,7 @@ Security Measures to prevent:
 * Do not return stack trace information in exception treatment containing sensitive data;
 * Create a version upgrade process;
 
-* Current adoption status:
-* Must be applied
+* Current adoption status: Must be applied
 
 
 
@@ -123,8 +116,7 @@ Security Measures to prevent:
 * Establish effective monitoring and alerting so that suspicious activities are detected and
 responded to in a timely fashion;
 
-* Current adoption status:
-* Must be applied
+* Current adoption status: Must be applied
 
 
 
@@ -147,8 +139,7 @@ security patches for older versions. If patching is not possible consider deploy
 a virtual patch to monitor detect or protect against the discovered issue.
 
 
-* Current adoption status:
-* Must be applied
+* Current adoption status: Must be applied
 
 
 
@@ -156,8 +147,7 @@ a virtual patch to monitor detect or protect against the discovered issue.
 Security Measures to prevent:
 * Handled by modern front-end frameworks;
 
-* Current adoption status:
-* Solved
+* Current adoption status: Solved
 
 
 
@@ -165,5 +155,4 @@ Security Measures to prevent:
 Security Measures to prevent:
 * All communications are made using JSON;
 
-* Current adoption status:
-* Solved
+* Current adoption status: Solved
