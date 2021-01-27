@@ -59,8 +59,8 @@ Based in the survey data it is possible to provide standard security recommendat
 software versions, encryption, kinds of testing, security evaluation tools.
 
 Aiming to get deeper in the security process, there are some general information regarding
-Security Good Practices that can be used as a reference in order to find out concepts that can be
+[Security Good Practices](https://github.com/golangspell/architecture/wiki/Security-Good-Practices) that can be used as a reference in order to find out concepts that can be
 used to let the software development aligned with the best practices to deliver secure software.
 
-In Architecture - Security Measures can be found the initial security measures that must be
+In[Security Measures](https://github.com/golangspell/architecture/wiki/Security-Measures) can be found the initial security measures that must be
 implemented in order to avoid the main threats selected in the security analysis.
