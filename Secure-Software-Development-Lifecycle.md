@@ -62,5 +62,5 @@ Aiming to get deeper in the security process, there are some general information
 [Security Good Practices](https://github.com/golangspell/architecture/wiki/Security-Good-Practices) that can be used as a reference in order to find out concepts that can be
 used to let the software development aligned with the best practices to deliver secure software.
 
-In[Security Measures](https://github.com/golangspell/architecture/wiki/Security-Measures) can be found the initial security measures that must be
+In [Security Measures](https://github.com/golangspell/architecture/wiki/Security-Measures) can be found the initial security measures that must be
 implemented in order to avoid the main threats selected in the security analysis.
