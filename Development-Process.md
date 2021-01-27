@@ -1,5 +1,3 @@
-# Development Process
-
 A well defined development process make it possible to improve communication inside and outside the teams, by clarifying what stages must be followed and what are the expected generated artifacts on each stage.
 
 Agile environments demands for simple and easy to follow processes, but still necessary having clear processes so that it is possible to get predictable results in the end of the development cycle and with the desired quality attributes.
