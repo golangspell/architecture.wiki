@@ -11,7 +11,7 @@ The development process is composed by the following phases:
 * [Grooming](https://github.com/golangspell/architecture/wiki/Development-Process#grooming) 
 * [Estimate](https://github.com/golangspell/architecture/wiki/Development-Process#estimate)
 * [Project Blueprint](https://github.com/golangspell/architecture/wiki/Development-Process#project-blueprint) 
-* [Development](https://github.com/golangspell/architecture/wiki/Development-Process#development) - DevOps - Q.A. 
+* [Development](https://github.com/golangspell/architecture/wiki/Development-Process#development) - [DevOps](https://github.com/golangspell/architecture/wiki/Development-Process#devops) - Q.A. 
 * Production
 
 In the next picture can be observed the development process phases with the respective connections and responsible specialists.
