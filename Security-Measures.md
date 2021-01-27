@@ -9,14 +9,14 @@ security measures is:
 
 Threat:
 
-• <Threat name>
+• [Threat name]
 
 Security Measures to prevent:
 
-• <List of measures to prevent the threat>
+• [List of measures to prevent the threat]
 
 Current adoption status:
-• <Solved (by frameworks / security tools) / Must be applied (human actions needed)>
+• [Solved (by frameworks / security tools) / Must be applied (human actions needed)]
 
 List of Threats addressed:
 • Injection
