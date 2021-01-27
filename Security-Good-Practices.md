@@ -64,7 +64,7 @@ https://www.owasp.org/index.php/ASVS_V19_Configuration (Follow basic concepts)
 
 # C2 Leverage Security Frameworks and Libraries - Tools
 * [Sonarqube](https://www.sonarqube.org)
-* [GitLab SAST](https://docs.gitlab.com/ee/ci/examples/sast.html
+* [GitLab SAST](https://docs.gitlab.com/ee/ci/examples/sast.html)
 * [GitLab SAST - Project](https://docs.gitlab.com/ee/user/project/merge_requests/sast.html)
 * [GitLab Dependency Scanning](https://docs.gitlab.com/ee/user/project/merge_requests/dependency_scanning.html)
 
