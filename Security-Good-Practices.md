@@ -185,9 +185,9 @@ or other personal information made available online." At AAL level 2 multi-facto
 is required including OTP or other forms of multi-factor implementation.
 Multi-factor authentication (MFA) ensures that users are who they claim to be by requiring them
 to identify themselves with a combination of:
-• Something you know – password or PIN;
-• Something you own – token or phone;
-• Something you are – biometrics, such as a fingerprint;
+* Something you know – password or PIN;
+* Something you own – token or phone;
+* Something you are – biometrics, such as a fingerprint;
 Using passwords as a sole factor provides weak security. Multi-factor solutions provide a more
 robust solution by requiring an attacker to acquire more than one element to authenticate with the
 service.
@@ -213,22 +213,22 @@ hardware cryptographic modules.
 
 ### Session Management Guidelines
 #### General guidelines
-• Ensure that the session id is long, unique and random;
-• The application should generate a new session or at least rotate the session id during
+* Ensure that the session id is long, unique and random;
+* The application should generate a new session or at least rotate the session id during
 authentication and re-authentication;
-• The application should implement an idle timeout after a period of inactivity and an
+* The application should implement an idle timeout after a period of inactivity and an
 absolute maximum lifetime for each session, after which users must re-authenticate. The
 length of the timeouts should be inversely proportional with the value of the data
 protected;
 
 #### Cookies guidelines
-• When browser cookies are used as the mechanism for tracking the session of an
+* When browser cookies are used as the mechanism for tracking the session of an
 authenticated user, these should be accessible to a minimum set of domains and paths and
 should be tagged to expire at, or soon after, the session’s validity period;
-• The ‘secure’ flag should be set to ensure the transfer is done via secure channel only
+* The ‘secure’ flag should be set to ensure the transfer is done via secure channel only
 (TLS);
-• HttpOnly flag should be set to prevent the cookie from being accessed via JavaScript;
-• Adding “samesite” attributes to cookies prevents some modern browsers from sending
+* HttpOnly flag should be set to prevent the cookie from being accessed via JavaScript;
+* Adding “samesite” attributes to cookies prevents some modern browsers from sending
 cookies with cross-site requests and provides protection against cross-site request forgery
 and information leakage attacks;
 
@@ -355,11 +355,11 @@ Secret keys are used in applications number of sensitive functions. For example,
 be used to to sign JWTs, protect credit cards, provide various forms of authentication as well as
 facilitation other sensitive security features. In managing keys, a number of rules should be
 followed including:
-• Ensure that any secret key is protected from unauthorized access;
-• Store keys in a proper secrets vault as described below;
-• Use independent keys when multiple keys are required;
-• Build support for changing algorithms and keys when needed;
-• Build application features to handle a key rotation;
+* Ensure that any secret key is protected from unauthorized access;
+* Store keys in a proper secrets vault as described below;
+* Use independent keys when multiple keys are required;
+* Build support for changing algorithms and keys when needed;
+* Build application features to handle a key rotation;
 
 ## Application Secrets Management
 Applications contain numerous "secrets" that are needed for security operations. These include
@@ -367,9 +367,9 @@ certificates, SQL connection passwords, third party service account credentials,
 keys, encryption keys and more. The unauthorized disclosure or modification of these secrets
 could lead to complete system compromise. In managing application secrets, consider the
 following.
-• Don’t store secrets in code, config files or pass them through environment variables. Use
+* Don’t store secrets in code, config files or pass them through environment variables. Use
 tools like GitRob or TruffleHog to scan code repos for secrets.
-• Keep keys and your other application-level secrets in a secrets vault like KeyWhiz or
+* Keep keys and your other application-level secrets in a secrets vault like KeyWhiz or
 Hashicorp’s Vault project or Amazon KMS to provide secure storage and access to
 application-level secrets at run-time.
 
@@ -384,28 +384,28 @@ and security purposes.
 
 ## Benefits of Security Logging
 Security logging can be used for:
-• Feeding intrusion detection systems;
-• Forensic analysis and investigations;
-• Satisfying regulatory compliance requirements;
+* Feeding intrusion detection systems;
+* Forensic analysis and investigations;
+* Satisfying regulatory compliance requirements;
 
 ## Security Logging Implementation
 The following is a list of security logging implementation best practices.
-• Follow a common logging format and approach within the system and across systems of
+* Follow a common logging format and approach within the system and across systems of
 an organization. An example of a common logging framework is the Apache Logging
 Services which helps provide logging consistency between Java, PHP, .NET, and C++
 applications;
-• Do not log too much or too little. For example, make sure to always log the timestamp
+* Do not log too much or too little. For example, make sure to always log the timestamp
 and identifying information including the source IP and user-id, but be careful not to log
 private or confidential data;
-• Pay close attention to time syncing across nodes to ensure that timestamps are consistent;
+* Pay close attention to time syncing across nodes to ensure that timestamps are consistent;
 
 ## Logging for Intrusion Detection and Response
 Use logging to identify activity that indicates that a user is behaving maliciously. Potentially
 malicious activity to log includes:
-• Submitted data that is outside of an expected numeric range;
-• Submitted data that involves changes to data that should not be modifiable (select list,
+* Submitted data that is outside of an expected numeric range;
+* Submitted data that involves changes to data that should not be modifiable (select list,
 checkbox or other limited entry component);
-• Requests that violate server-side access control rules;
+* Requests that violate server-side access control rules;
 When your application encounters such activity, your application should at the very least log the
 activity and mark it as a high severity issue. Ideally, your application should also respond to a
 
@@ -416,13 +416,13 @@ attacks.
 ## Secure Logging Design
 Logging solutions must be built and managed in a secure way. Secure Logging design may
 include the following:
-• Encode and validate any dangerous characters before logging to prevent log injection or
+* Encode and validate any dangerous characters before logging to prevent log injection or
 log forging attacks;
-• Do not log sensitive information. For example, do not log password, session ID, credit
+* Do not log sensitive information. For example, do not log password, session ID, credit
 cards, or social security numbers;
-• Protect log integrity. An attacker may attempt to tamper with the logs. Therefore, the
+* Protect log integrity. An attacker may attempt to tamper with the logs. Therefore, the
 permission of log files and log changes audit should be considered;
-• Forward logs from distributed systems to a central, secure logging service. This will sure
+* Forward logs from distributed systems to a central, secure logging service. This will sure
 log data cannot be lost if one node is compromised. This also allows for centralized
 monitoring.
 
@@ -445,23 +445,23 @@ Researchers at the University of Toronto have found that even small mistakes in 
 or forgetting to handle errors can lead to catastrophic failures in distributed systems.
 
 Mistakes in error handling can lead to different kinds of security vulnerabilities.
-• Information leakage: Leaking sensitive information in error messages can unintentionally
+* Information leakage: Leaking sensitive information in error messages can unintentionally
 help attackers. For example, an error that returns a stack trace or other internal error
 details can provide an attacker with information about your environment. Even small
 differences in handling different error conditions (e.g., returning "invalid user" or "invalid
 password" on authentication errors) can provide valuable clues to attackers. As described
 above, be sure to log error details for forensics and debugging purposes, but don’t expose
 this information, especially to an external client;
-• TLS bypass: The Apple goto "fail bug" was a control-flow error in error handling code
+* TLS bypass: The Apple goto "fail bug" was a control-flow error in error handling code
 that lead to a complete compromise of TLS connections on apple systems;
-• DOS: A lack of basic error handling can lead to system shutdown. This is usually a fairly
+* DOS: A lack of basic error handling can lead to system shutdown. This is usually a fairly
 easy vulnerability for attackers to exploit. Other error handling problems could lead to
 increased usage of CPU or disk in ways that could degrade the system.
 
 ## Positive Advice
-• Ensure that all unexpected behavior is correctly handled inside the application;
-• Ensure that error messages displayed to users do not leak critical data, but are still
+* Ensure that all unexpected behavior is correctly handled inside the application;
+* Ensure that error messages displayed to users do not leak critical data, but are still
 verbose enough to enable the proper user response;
-• Ensure that exceptions are logged in a way that gives enough information for support,
+* Ensure that exceptions are logged in a way that gives enough information for support,
 QA, forensics or incident response teams to understand the problem;
-• Carefully test and verify error handling code.
+* Carefully test and verify error handling code.
