@@ -12,3 +12,35 @@ it's possible to achieve a clear responsibilities division between the applicati
 In the next image can be observed the model proposed by Robert Martin.
 
 ![Clean Architecture](https://github.com/golangspell/architecture/blob/master/img/CleanArchitecture.png?raw=true)
+
+Basically the tiers are separated in successive levels, containing artifacts with different
+abstraction levels. Moving from the inner concepts to the outer ones, we are moving from the
+business related logic to the tools and frameworks that support them.
+
+A important aspect to note here is that, how it's possible to see looking to the arrows direction,
+are only allowed code references from the outer levels to the inner levels. Backwards references
+are possible through inversion of control (injection).
+
+A valid package separation to achieve this could be the one following described.
+
+* [root package]
+    * config
+    * domain
+    * usecase
+    * controller
+    * gateway
+        * mongo
+        * cassandra
+        * elastic
+        * kafka
+        * eventhub
+
+Packages description:
+* **[root package]**: Main package, containing all the inner application packages. 
+* **config**: Configuration of the application environment, tools and frameworks.
+* **domain**: Contains all the domain entities.
+* **usecase**: Contains the classes implementing the use cases the application is supposed to provide.
+* **controller**: Contains the (REST) controllers from the application.
+* **gateway**: Adapters for the IO mechanisms, like databases, http, filesystem.
+
+Further details can be found here: The Clean Architecture and in the Clean Architecture Book.
