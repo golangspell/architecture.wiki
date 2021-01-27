@@ -8,7 +8,7 @@ The Development Process is intrinsically connected to the [Secure Software Devel
 
 The development process is composed by the following phases:
 * [Analysis](https://github.com/golangspell/architecture/wiki/Development-Process#analysis) 
-* Grooming 
+* [Grooming](https://github.com/golangspell/architecture/wiki/Development-Process#grooming) 
 * Estimate
 * Project Blueprint 
 * Development - DevOps - Q.A. 
