@@ -18,4 +18,4 @@ With Go we take an unusual approach and let the machine take care of most format
 Golang Effective Go
 
 Details:
-(Go Formatting)[https://blog.golang.org/gofmt]
+[Go Formatting](https://blog.golang.org/gofmt)
