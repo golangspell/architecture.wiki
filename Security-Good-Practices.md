@@ -30,8 +30,8 @@ The original list of common threats that must be avoided are:
 * A10:2017 - Insufficient Logging&Monitoring [NEW,Comm.]
 
 Aiming to address these common threats with proactive actions during the project development
-lifecycle, can be applied the guidelines recommended by OWASP in OWASP Top 10 Proactive
-Controls V3. The Top 10 Proactive Controls are defensive techniques to apply during the
+lifecycle, can be applied the guidelines recommended by OWASP in [OWASP Top 10 Proactive
+Controls V3](https://owasp.org/www-project-proactive-controls/). The Top 10 Proactive Controls are defensive techniques to apply during the
 development lifecycle to avoid risks described in OWASP Top 10.
 
 The original list of defensive techniques can be observed following:
