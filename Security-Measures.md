@@ -24,8 +24,8 @@ List of Threats addressed:
 
 The standard adopted to present the security measures is:
 
-Threat:
-* ## [Threat name]
+
+* ## Threat: [Threat name]
 
 Security Measures to prevent:
 
@@ -45,8 +45,8 @@ Following will be presented the specific measures for the known threads:
 
 
 
-Threat:
-* ## Injection
+
+* ## Threat: Injection
 Security Measures to prevent:
 * Always use parameterized queries to avoid code injection;
 
@@ -54,8 +54,8 @@ Security Measures to prevent:
 * Must be applied
 
 
-Threat:
-* ## Broken authentication
+
+* ## Threat: Broken authentication
 Security Measures to prevent:
 * Never to deploy with default credentials;
 * Follow the Rakuten Global password standards for defining passwords;
@@ -68,8 +68,8 @@ Security Measures to prevent:
 * Must be applied
 
 
-Threat:
-* ## Sensitive Data Exposure
+
+* ## Threat: Sensitive Data Exposure
 Security Measures to prevent:
 * Always use HTTPS for API communication;
 * Don’t store sensitive data unnecessarily;
@@ -84,8 +84,8 @@ classification;
 * Must be applied
 
 
-Threat:
-* ## XXE External Entities
+
+* ## Threat: XXE External Entities
 Security Measures to prevent:
 * Preferably avoid using XML for integration, use JSON instead;
 
@@ -93,8 +93,8 @@ Security Measures to prevent:
 * Must be applied
 
 
-Threat:
-* ## Broken Access Control
+
+* ## Threat: Broken Access Control
 Security Measures to prevent:
 * Every verification must be done in the server-side;
 * All API must be private by default, deny by default, enforce record ownership, rather
@@ -104,8 +104,8 @@ than accepting that the user can create, read, update, or delete any record;
 * Must be applied
 
 
-Threat:
-* ## Security Misconfiguration
+
+* ## Threat: Security Misconfiguration
 Security Measures to prevent:
 * Automate deployment process;
 * Use templates for application creation;
@@ -116,8 +116,8 @@ Security Measures to prevent:
 * Must be applied
 
 
-Threat:
-* ## Insufficient Logging and Monitoring
+
+* ## Threat: Insufficient Logging and Monitoring
 
 Security Measures to prevent:
 * Establish effective monitoring and alerting so that suspicious activities are detected and
@@ -127,8 +127,8 @@ responded to in a timely fashion;
 * Must be applied
 
 
-Threat:
-* ## Using Components with known Vulnerabilities
+
+* ## Threat: Using Components with known Vulnerabilities
 Security Measures to prevent:
 * Implement a patch management process to:
 
@@ -151,8 +151,8 @@ a virtual patch to monitor detect or protect against the discovered issue.
 * Must be applied
 
 
-Threat:
-* ## Cross-Site Scripting (XSS)
+
+* ## Threat: Cross-Site Scripting (XSS)
 Security Measures to prevent:
 * Handled by modern front-end frameworks;
 
@@ -160,8 +160,8 @@ Security Measures to prevent:
 * Solved
 
 
-Threat:
-* ## Insecure Deserialization
+
+* ## Threat: Insecure Deserialization
 Security Measures to prevent:
 * All communications are made using JSON;
 
