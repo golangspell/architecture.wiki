@@ -4,21 +4,7 @@ actions aimed for protection.
 Once the basics are reached, the next step is to implement security activities iteratively, starting
 with a minimum set and evolving to a more comprehensive group.
 Here can be found the set of security measures that must be implemented in order to begin
-applying the Secure Software Development Lifecycle. The standard adopted to present the
-security measures is:
-
-
-Threat:
-
-* ## [Threat name]
-
-Security Measures to prevent:
-
-* [List of measures to prevent the threat]
-
-
-* Current adoption status:
-* [Solved (by frameworks / security tools) / Must be applied (human actions needed)]
+applying the Secure Software Development Lifecycle. 
 
 List of Threats addressed:
 
@@ -32,6 +18,21 @@ List of Threats addressed:
 * Using Components with known Vulnerabilities
 * Cross-Site Scripting (XSS)
 * Insecure Deserialization
+
+
+The standard adopted to present the security measures is:
+
+Threat:
+* ## [Threat name]
+
+Security Measures to prevent:
+
+* [List of measures to prevent the threat]
+
+
+* Current adoption status:
+* [Solved (by frameworks / security tools) / Must be applied (human actions needed)]
+
 
 
 Threat:
