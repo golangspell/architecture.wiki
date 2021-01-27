@@ -162,18 +162,11 @@ passwords.
 ### Password policy
 Passwords should comply with the following requirements at the very least:
 
-• be at least 8 characters in length if multi-factor authentication (MFA) and other controls
-are also used. If MFA is not possible, this should be increased to at least 10 characters;
-• all printing ASCII characters as well as the space character should be acceptable in
-memorized secrets;
-• encourage the use of long passwords and passphrases;
-• remove complexity requirements as these have been found to be of limited effectiveness.
-Instead, the adoption of MFA or longer password lengths is recommended;
-• ensure that passwords used are not commonly used passwords that have been already
-been leaked in a previous compromise. You may choose to block the top 1000 or 10000
-most common passwords which meet the above length requirements and are found in
-compromised password lists. The following link contains the most commonly found
-passwords: https://github.com/danielmiessler/SecLists/tree/master/Passwords
+* be at least 8 characters in length if multi-factor authentication (MFA) and other controls are also used. If MFA is not possible, this should be increased to at least 10 characters;
+* all printing ASCII characters as well as the space character should be acceptable in memorized secrets;
+* encourage the use of long passwords and passphrases;
+* remove complexity requirements as these have been found to be of limited effectiveness. Instead, the adoption of MFA or longer password lengths is recommended;
+* ensure that passwords used are not commonly used passwords that have been already been leaked in a previous compromise. You may choose to block the top 1000 or 10000 most common passwords which meet the above length requirements and are found in compromised password lists. The following link contains the most commonly found passwords: https://github.com/danielmiessler/SecLists/tree/master/Passwords
 
 ### Implement Secure Password Recovery Mechanism
 It is common for an application to have a mechanism for a user to gain access to their account in
