@@ -43,4 +43,4 @@ Packages description:
 * **controller**: Contains the (REST) controllers from the application.
 * **gateway**: Adapters for the IO mechanisms, like databases, http, filesystem.
 
-Further details can be found here: The Clean Architecture and in the Clean Architecture Book.
+Further details can be found here: [The Clean Architecture](https://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html) and in the Clean Architecture Book.
