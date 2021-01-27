@@ -1,10 +1,13 @@
 # Development Process
 
 A well defined development process make it possible to improve communication inside and outside the teams, by clarifying what stages must be followed and what are the expected generated artifacts on each stage.
+
 Agile environments demands for simple and easy to follow processes, but still necessary having clear processes so that it is possible to get predictable results in the end of the development cycle and with the desired quality attributes.
+
 This space is aimed to provide the current development process, serving as a guide during the software development lifecycle.
 
 The Development Process is intrinsically connected to the [Secure Software Development Lifecycle](https://github.com/golangspell/architecture/wiki/Secure-Software-Development-Lifecycle), so that is mandatory to apply the concepts contained in both to ensure that the delivered software will be in accordance with the desired functional and non-functional requirements.
+
 The development process is composed by the following phases:
 * Analysis 
 * Grooming 
@@ -65,55 +68,75 @@ The time limit to finish the Grooming is the end of the former Sprint.
     1. What regression testing must be prepared;
     1. What kind of monitoring is needed;
   
-Estimate
-Responsible: Development Specialists, Q.A. Specialists Description:
+# Estimate
+## Responsible: 
+Development Specialists, Q.A. Specialists 
+## Description:
 In this phase, based in the artifacts generated through the previous phases, the Development and Q.A. specialists estimate the effort needed to deliver the complete solution.
 The effort measure here is abstract, based on Story Points. The Sprints history will help the Product Specialists to have an approximated idea of how many hours are equivalent to the estimated Story Points. With this, it is possible to get the Average Story Points capacity that fits a single Sprint.
 The best approach to obtain the Story Points is to run Scrum Poker rounds for each feature, discussing any judgment differences until get a common number accepted from everyone.
-When: Sprint Planning Output:
+## When: 
+Sprint Planning 
+## Output:
 The effort estimated to deliver each User Story and each Security Story, considering all activities (Development, DevOps, Q.A.)
-Project Blueprint
-Responsible: Development Specialists Description:
+
+# Project Blueprint
+## Responsible: 
+Development Specialists 
+## Description:
 In this phase the Development Specialists work out a high level design of the solution. The main goal is to represent the main solution components, the component interactions and the basic topology.
 If there are complex processes delivered by the solution, can be added to the Project Blueprint some details about these complex processes.
-After defining the solution core design, it's important to answer the Security Survey in order to find out what are the aspects needed to take care of, from the security point of view. The answers
- 
-to the Security Survey will be the basis to create the Security Stories, that contains the security non-functional requirements.
-When: First Sprint activity (all team members participate) Output:
-• Project description - link to the Macro description provided in the Analysis phase;
-• Component diagram;
-• Sequence and / or Activity diagrams (only if there are complex processes that worth to be
-represented);
-• Links to the User Stories provided in the Analysis phase;
-• Security Survey;
-• Security Stories;
-Development
-Responsible: Development Specialists Description:
+After defining the solution core design, it's important to answer the Security Survey in order to find out what are the aspects needed to take care of, from the security point of view. The answers to the Security Survey will be the basis to create the Security Stories, that contains the security non-functional requirements.
+## When: 
+First Sprint activity (all team members participate) 
+## Output:
+* Project description - link to the Macro description provided in the Analysis phase;
+* Component diagram;
+* Sequence and / or Activity diagrams (only if there are complex processes that worth to be represented);
+* Links to the User Stories provided in the Analysis phase;
+* Security Survey;
+* Security Stories;
+
+# Development
+## Responsible: 
+Development Specialists 
+## Description:
 In this phase the Development Specialists work on the activities (User Stories and Security Stories) estimated and selected to the sprint. The tasks are not assigned to specific team members, they are picked up by the team members in order of priority (the activities are ordered from the ones that deliver more value to business to the ones that deliver less value. After finishing a task, a Code Review activity take place, in which another team member(s) do a revision in the software delivered in order to improve the code, if possible, and to avoid potential security issues (Security Good Practices).
-When: Must be finished (along with Q.A. and DevOps) before the Spring ends. Output:
-Working software. The meaning of Working Software here is software built, tested and with the required automation. The software must be ready to be delivered in production.
+## When: 
+Must be finished (along with Q.A. and DevOps) before the Spring ends. 
+## Output:
+**Working software**. The meaning of Working Software here is software built, tested and with the required automation. The software must be ready to be delivered in production.
     
-DevOps
-Responsible: Development Specialists, Infrastructure Specialists
-Description:
+# DevOps
+## Responsible: 
+Development Specialists, Infrastructure Specialists
+## Description:
 In this phase the Development Specialists work together with the Infrastructure Specialists to provide the solution's infrastructure as code, so that the artifacts delivery can be done using a repeatable process, avoiding manual (error prone) activities. This phase occurs in parallel with the Development phase and the DevOps code related to the solution under development must be stored in the same repository than the business code, as a unit.
-When: Must be finished (along with Q.A. and Development) before the Spring ends. Output:
+## When: 
+Must be finished (along with Q.A. and Development) before the Spring ends. 
+## Output:
 All the Automation code needed to maintain the solution throughout its lifecycle.
-Q.A.
-Responsible: Q.A. Specialists, Development Specialists, Infrastructure
-Specialists, Product Specialists Description:
+
+# Q.A.
+## Responsible: 
+Q.A. Specialists, Development Specialists, Infrastructure Specialists, Product Specialists 
+## Description:
 In this phase, all the artifacts delivered by the Development Specialists are tested. The activities of this phase occurs in parallel with the Development phase and the DevOps phase.
 Whenever is possible it's a good idea to automate the testing, making it easier to test the current artifact and to maintain the regression testing scenarios.
-When: Must be finished (along with Development and DevOps) before the Spring ends.
-Output:
+## When: 
+Must be finished (along with Development and DevOps) before the Spring ends.
+
+## Output:
 All the Automated tests, the Manual Test Plan and the Test Execution Report showing that all the verifications were well succeeded. This phase is aimed to check if the feature is working as requested in the Analysis phase.
     
-Production
-Responsible: Development Specialists, Infrastructure Specialists, Product
-Specialists, Q.A. Specialists
-Description:
+# Production
+## Responsible: 
+Development Specialists, Infrastructure Specialists, Product Specialists, Q.A. Specialists
+## Description:
 This phase starts when the solution is deployed in production and keep active through all the solution lifecycle. When it is needed to evolve or fix the solution, it's triggered the iterative development process and the previous phases are repeated until the solution state turn back to Production.
-When: From the solution delivery on. Output:
+## When: 
+From the solution delivery on. 
+## Output:
 Business value delivered
  
 
