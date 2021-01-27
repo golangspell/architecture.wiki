@@ -16,5 +16,6 @@ if everyone adheres to the same style. The problem is how to approach this Utopi
 prescriptive style guide.
 With Go we take an unusual approach and let the machine take care of most formatting issues." -
 Golang Effective Go
+
 Details:
-Go Formatting
+(Go Formatting)[https://blog.golang.org/gofmt]
