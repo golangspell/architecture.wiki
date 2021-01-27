@@ -84,7 +84,7 @@ procedure construction.
 
 A good list of query parameterization examples in ASP , ColdFusion , C# , Delphi, .NET , Go ,
 Java , Perl , PHP , PL/SQL , PostgreSQL, Python , R , Ruby and Scheme can be found at
-http://bobby-tables.com and the OWASP Cheat Sheet on Query Parameterization.
+http://bobby-tables.com and the [OWASP Cheat Sheet on Query Parameterization](https://cheatsheetseries.owasp.org/cheatsheets/Query_Parameterization_Cheat_Sheet.html).
 
 ### Caution on Query Parameterization
 Certain locations in a database query are not parameterizable. These locations are different for
