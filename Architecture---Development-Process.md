@@ -55,15 +55,15 @@ The time limit to finish the Grooming is the end of the former Sprint.
 * The improved User Stories, with the new information gathered during the Grooming;
 * A primitive work plan made by Development and Q.A. specialists:
 1. Development:
-1.1. What will be the technologies used in the project;
-1.1. What services must be built;
-1.1. What existent features can be reused;
-1.1. What will be the basic systems interactions;
+    1. What will be the technologies used in the project;
+    1. What services must be built;
+    1. What existent features can be reused;
+    1. What will be the basic systems interactions;
 1. Q.A.
-1.1. What aspects must be tested in the new artifacts;
-1.1. What possible impacts must be checked in the existent features;
-1.1. What regression testing must be prepared;
-1.1. What kind of monitoring is needed;
+    1. What aspects must be tested in the new artifacts;
+    1. What possible impacts must be checked in the existent features;
+    1. What regression testing must be prepared;
+    1. What kind of monitoring is needed;
   
 Estimate
 Responsible: Development Specialists, Q.A. Specialists Description:
