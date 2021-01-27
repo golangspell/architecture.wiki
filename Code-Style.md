@@ -6,8 +6,8 @@ Google recommendations are pretty straightforward, well documented and field tes
 There are Google Java Style configuration files, that can be imported in Intellij and Eclipse. You
 can find both here:
 
-Intellij: intellij-java-google-style.xml
-Eclipse: eclipse-java-google-style.xml
+* Intellij: [intellij-java-google-style.xml](https://github.com/golangspell/architecture/blob/master/codestyle/intellij-java-google-style.xml?raw=true)
+* Eclipse: [eclipse-java-google-style.xml](https://github.com/golangspell/architecture/blob/master/codestyle/eclipse-java-google-style.xml?raw=true)
 
 # Go
 "Formatting issues are the most contentious but the least consequential. People can adapt to
