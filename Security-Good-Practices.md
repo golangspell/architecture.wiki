@@ -63,14 +63,10 @@ https://www.owasp.org/index.php/ASVS_V13_Malicious_Code (Follow basic concepts)
 https://www.owasp.org/index.php/ASVS_V19_Configuration (Follow basic concepts)
 
 # C2 Leverage Security Frameworks and Libraries - Tools
-Sonarqube
-GitLab SAST
-(https://docs.gitlab.com/ee/ci/examples/sast.html, https://docs.gitlab.com/ee/user/project/merge_r
-equests/sast.html)
-GitLab Dependency Scanning
-(https://docs.gitlab.com/ee/user/project/merge_requests/dependency_scanning.html)
-TODO: Find / Develop a tool for security surveys (the tool must receive survey data and provide
-security activities, as Security Stories, based on the survey data)
+* [Sonarqube](https://www.sonarqube.org)
+* [GitLab SAST](https://docs.gitlab.com/ee/ci/examples/sast.html
+* [GitLab SAST - Project](https://docs.gitlab.com/ee/user/project/merge_requests/sast.html)
+* [GitLab Dependency Scanning](https://docs.gitlab.com/ee/user/project/merge_requests/dependency_scanning.html)
 
 # C3 Secure Database Access - Recommendations
 ## Secure Queries
