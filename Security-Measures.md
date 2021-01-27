@@ -34,6 +34,8 @@ Security Measures to prevent:
 * [Solved (by frameworks / security tools) / Must be applied (human actions needed)]
 
 
+Following will be presented the specific measures for the known threads: 
+
 
 Threat:
 * ## Injection
