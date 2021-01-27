@@ -188,6 +188,7 @@ to identify themselves with a combination of:
 * Something you know – password or PIN;
 * Something you own – token or phone;
 * Something you are – biometrics, such as a fingerprint;
+
 Using passwords as a sole factor provides weak security. Multi-factor solutions provide a more
 robust solution by requiring an attacker to acquire more than one element to authenticate with the
 service.
