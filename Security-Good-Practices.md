@@ -18,16 +18,16 @@ management.
 
 The original list of common threats that must be avoided are:
 
-A1:2017 – Injection
-A2:2017 – Broken Authentication
-A3:2017 - Sensitive Data Exposure
-A4:2017 - XML External Entities (XXE) [NEW]
-A5:2017 - Broken Access Control [Merged]
-A6:2017 – Security Misconfiguration
-A7:2017 – Cross-Site Scripting (XSS)
-A8:2017 - Insecure Deserialization [NEW, Community]
-A9:2017 - Using Components with Known Vulnerabilities
-A10:2017 - Insufficient Logging&Monitoring [NEW,Comm.]
+* A1:2017 – Injection
+* A2:2017 – Broken Authentication
+* A3:2017 - Sensitive Data Exposure
+* A4:2017 - XML External Entities (XXE) [NEW]
+* A5:2017 - Broken Access Control [Merged]
+* A6:2017 – Security Misconfiguration
+* A7:2017 – Cross-Site Scripting (XSS)
+* A8:2017 - Insecure Deserialization [NEW, Community]
+* A9:2017 - Using Components with Known Vulnerabilities
+* A10:2017 - Insufficient Logging&Monitoring [NEW,Comm.]
 
 Aiming to address these common threats with proactive actions during the project development
 lifecycle, can be applied the guidelines recommended by OWASP in OWASP Top 10 Proactive
@@ -36,16 +36,16 @@ development lifecycle to avoid risks described in OWASP Top 10.
 
 The original list of defensive techniques can be observed following:
 
-C1: Define Security Requirements
-C2: Leverage Security Frameworks and Libraries
-C3: Secure Database Access
-C4: Encode and Escape Data
-C5: Validate All Inputs
-C6: Implement Digital Identity
-C7: Enforce Access Controls
-C8: Protect Data Everywhere
-C9: Implement Security Logging and Monitoring
-C10: Handle All Errors and Exceptions
+* C1: Define Security Requirements
+* C2: Leverage Security Frameworks and Libraries
+* C3: Secure Database Access
+* C4: Encode and Escape Data
+* C5: Validate All Inputs
+* C6: Implement Digital Identity
+* C7: Enforce Access Controls
+* C8: Protect Data Everywhere
+* C9: Implement Security Logging and Monitoring
+* C10: Handle All Errors and Exceptions
 
 # C1 Define Security Requirements - Targets
 https://www.owasp.org/index.php/ASVS_V1_Architecture (Initial target - L2)
