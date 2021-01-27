@@ -14,6 +14,7 @@ can find both here:
 different formatting styles but it's better if they don't have to, and less time is devoted to the topic
 if everyone adheres to the same style. The problem is how to approach this Utopia without a long
 prescriptive style guide.
+
 With Go we take an unusual approach and let the machine take care of most formatting issues." -
 Golang Effective Go
 
