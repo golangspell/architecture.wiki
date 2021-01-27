@@ -124,19 +124,12 @@ responded to in a timely fashion;
 Security Measures to prevent:
 * Implement a patch management process to:
 
-** Remove unused dependencies;
-** Continuously inventory the versions of both client-side and server-side
-components (e.g. frameworks libraries) and their dependencies using tools like
-versions DependencyCheck, retire.js etc.
-** Subscribe to email alerts for security vulnerabilities related to components you
-use;
-** Only obtain components from official sources over secure links. Prefer signed
-packages to reduce the chance of including a modified malicious component;
-** Continuously monitor sources like CVE and NVD for vulnerabilities in the
-components. Use software composition analysis tools to automate the process;
-** Monitor for libraries and components that are unmaintained or do not create
-security patches for older versions. If patching is not possible consider deploying
-a virtual patch to monitor detect or protect against the discovered issue.
+1. Remove unused dependencies;
+1. Continuously inventory the versions of both client-side and server-side components (e.g. frameworks libraries) and their dependencies using tools like versions DependencyCheck, retire.js etc.
+1. Subscribe to email alerts for security vulnerabilities related to components you use;
+1. Only obtain components from official sources over secure links. Prefer signed packages to reduce the chance of including a modified malicious component;
+1. Continuously monitor sources like CVE and NVD for vulnerabilities in the components. Use software composition analysis tools to automate the process;
+1. Monitor for libraries and components that are unmaintained or do not create security patches for older versions. If patching is not possible consider deploying a virtual patch to monitor detect or protect against the discovered issue.
 
 
 * Current adoption status: Must be applied
