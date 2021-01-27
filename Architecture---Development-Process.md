@@ -22,41 +22,48 @@ In the next picture can be observed how the planning phases are distributed in t
 
 ![Sprint Timeline](https://github.com/golangspell/architecture/blob/master/img/SprintTimeline.png?raw=true)
 
-Analysis
-Responsible: Product Specialists Description:
+# Analysis
+## Responsible: 
+Product Specialists 
+## Description:
 In this phase, the product specialists analyzes a business demand to define clearly what is the problem that must be solved, who are the main interested actors (demanding the new
 solution), how the feature would work (high level business rules) and why the solution delivers real value to the business.
-When: The time limit to finish the Analysis is the middle of the former Sprint, so that there will be enough time to finish the Grooming before the Sprint starts.
-Output:
+## When: 
+The time limit to finish the Analysis is the middle of the former Sprint, so that there will be enough time to finish the Grooming before the Sprint starts.
+## Output:
 The desired output artifacts of this phase are:
-• Macro description of the business need that motivated the solution;
-• User Stories describing what features must be delivered by the provided solution. The
+* Macro description of the business need that motivated the solution;
+* User Stories describing what features must be delivered by the provided solution. The
 feature meaning here is related to the business need that must be fulfilled, not related to the technical solution. One example of Use Story title could be "Register Customer" (not "Save a Customer in the Database" or something similar). A Use Story must contain what feature must be delivered, to whom, with what purpose, how (specific business rules) and why. The User Stories can be structured like this:
-o As a Rakuten user,
-o I want to be able to register myself by inputing my personal data, my address and
+* **As** a user of my e-commerce,
+* **I want to** be able to register myself by inputing my personal data, my address and
 my financial data,
-o So that I can receive information about campaigns, store Superpoints and buy
-products.
+* **So that** I can receive information about campaigns and I can buy products with one click.
  
-As a fragment identifies who is the actor interested in the solution.
-I want to fragment shows what is the feature to deliver and how must be the behavior ("by inputing my personal data, my address and my financial data"). This is the place to put all relevant business rules information.
-So that fragment is used to make it explicit why the solution delivers value to the business.
-Grooming
-Responsible: Product Specialists, Development Specialists, Q.A. Specialists Description:
+**As** a fragment identifies who is the actor interested in the solution.
+**I want to** fragment shows what is the feature to deliver and how must be the behavior ("by inputing my personal data, my address and my financial data"). This is the place to put all relevant business rules information.
+**So that** fragment is used to make it explicit why the solution delivers value to the business.
+
+# Grooming
+## Responsible: 
+Product Specialists, Development Specialists, Q.A. Specialists 
+## Description:
 In this phase, the Product Specialists presents the new business demand to the Development and Q.A. specialists. The main goal here is to understand the details of what must be built (what, how, who, and why, discovered in the Analysis phase). This is an opportunity to not only get known about the solution but also to find eventual gaps in the Analysis that must be fulfilled before start the development.
-When: The time limit to finish the Grooming is the end of the former Sprint. Output:
-• The improved User Stories, with the new information gathered during the Grooming;
-• A primitive work plan made by Development and Q.A. specialists:
-o Development:
-§ What will be the technologies used in the project;
-§ What services must be built;
-§ What existent features can be reused;
-§ What will be the basic systems interactions;
-o Q.A.
-§ What aspects must be tested in the new artifacts;
-§ What possible impacts must be checked in the existent features;
-§ What regression testing must be prepared;
-§ What kind of monitoring is needed;
+## When: 
+The time limit to finish the Grooming is the end of the former Sprint. 
+## Output:
+* The improved User Stories, with the new information gathered during the Grooming;
+* A primitive work plan made by Development and Q.A. specialists:
+1. Development:
+1.1 What will be the technologies used in the project;
+1.1 What services must be built;
+1.1 What existent features can be reused;
+1.1 What will be the basic systems interactions;
+1. Q.A.
+1.1 What aspects must be tested in the new artifacts;
+1.1 What possible impacts must be checked in the existent features;
+1.1 What regression testing must be prepared;
+1.1 What kind of monitoring is needed;
   
 Estimate
 Responsible: Development Specialists, Q.A. Specialists Description:
