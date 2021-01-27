@@ -36,16 +36,16 @@ development lifecycle to avoid risks described in OWASP Top 10.
 
 The original list of defensive techniques can be observed following:
 
-* C1: Define Security Requirements
-* C2: Leverage Security Frameworks and Libraries
-* C3: Secure Database Access
-* C4: Encode and Escape Data
-* C5: Validate All Inputs
-* C6: Implement Digital Identity
-* C7: Enforce Access Controls
-* C8: Protect Data Everywhere
-* C9: Implement Security Logging and Monitoring
-* C10: Handle All Errors and Exceptions
+* [C1: Define Security Requirements](https://owasp.org/www-project-proactive-controls/v3/en/c1-security-requirements)
+* [C2: Leverage Security Frameworks and Libraries](https://owasp.org/www-project-proactive-controls/v3/en/c2-leverage-security-frameworks-libraries)
+* [C3: Secure Database Access](https://owasp-top-10-proactive-controls-2018.readthedocs.io/en/latest/c3-secure-database-access.html)
+* [C4: Encode and Escape Data](https://owasp.org/www-project-proactive-controls/v3/en/c4-encode-escape-data)
+* [C5: Validate All Inputs](https://owasp.org/www-project-proactive-controls/v3/en/c5-validate-inputs)
+* [C6: Implement Digital Identity](https://owasp-top-10-proactive-controls-2018.readthedocs.io/en/latest/c6-implement-digital-identity.html)
+* [C7: Enforce Access Controls](https://owasp.org/www-project-proactive-controls/v3/en/c7-enforce-access-controls)
+* [C8: Protect Data Everywhere](https://owasp.org/www-project-proactive-controls/v3/en/c8-protect-data-everywhere)
+* [C9: Implement Security Logging and Monitoring](https://owasp.org/www-project-proactive-controls/v3/en/c9-security-logging)
+* [C10: Handle All Errors and Exceptions](https://owasp.org/www-project-proactive-controls/v3/en/c10-errors-exceptions)
 
 # C1 Define Security Requirements - Targets
 https://www.owasp.org/index.php/ASVS_V1_Architecture (Initial target - L2)
