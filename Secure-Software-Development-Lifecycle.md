@@ -37,23 +37,22 @@ The threat analysis can be done based in Security Stories, created specially to 
 scenarios covered by specific User Stories. A simple survey that does light-weight threat
 modeling can be used to generate Security Stories. A simple skeleton that could be used in a
 security survey could be:
-• Module / Microservice name
-
-• Features (link to User Stories)
-• Language and Platform
-o Programming language (e.g.: Java, PHP)
-o Technology / Platform (e.g.: Laravel, Spring Cloud, .NET Core, React, Android,
+* Module / Microservice name
+* Features (link to User Stories)
+* Language and Platform
+    1. Programming language (e.g.: Java, PHP)
+    1. Technology / Platform (e.g.: Laravel, Spring Cloud, .NET Core, React, Android,
 IOS)
-o Data storage
-• Related Modules / Microservices
-• Infrastructure
-o Data Center / Cloud
-o External / Internal network access
-o Protocols
-• Compliance Requirements (e.g.: GDPR, SOX)
-• Development / Test Tools
-• Sensitive data
-• Users and Roles
+    1. Data storage
+* Related Modules / Microservices
+* Infrastructure
+    1. Data Center / Cloud
+    1. External / Internal network access
+    1. Protocols
+* Compliance Requirements (e.g.: GDPR, SOX)
+* Development / Test Tools
+* Sensitive data
+* Users and Roles
 
 Based in the survey data it is possible to provide standard security recommendations like
 software versions, encryption, kinds of testing, security evaluation tools.
